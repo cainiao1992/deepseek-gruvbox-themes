@@ -1,6 +1,8 @@
 # deepseek-gruvbox-themes
 
 [![ci](https://github.com/kuzmin-lemmi/deepseek-gruvbox-themes/actions/workflows/ci.yml/badge.svg)](https://github.com/kuzmin-lemmi/deepseek-gruvbox-themes/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/deepseek-gruvbox-themes.svg)](https://www.npmjs.com/package/deepseek-gruvbox-themes)
+[![Open Plugin Market](https://img.shields.io/endpoint?url=https%3A%2F%2Fdshopen.org%2Fbadge%2Fdeepseek-gruvbox-themes.json)](https://dshopen.org/plugins/deepseek-gruvbox-themes/)
 
 Семь тем Gruvbox для [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): переключатель с предпросмотром в разделе **Настройки → Основные**, сохранение выбора, автоматическое следование светлой/тёмной схеме системы и небольшой инструмент для агента.
 
@@ -78,13 +80,15 @@
 
 ## Установка
 
-Плагин устанавливается через менеджер плагинов — эквивалент команды:
+Рекомендуемая установка — из npm:
 
 ```sh
-dsh plugin --profile desktop add ./deepseek-gruvbox-themes
+dsh plugin --profile desktop add deepseek-gruvbox-themes
 ```
 
-Другие варианты:
+Подставьте своё имя профиля вместо `desktop` (`web`, …).
+
+### Другие варианты
 
 ```sh
 # из GitHub
@@ -92,12 +96,9 @@ dsh plugin --profile desktop add github:kuzmin-lemmi/deepseek-gruvbox-themes
 
 # из локальной копии
 dsh plugin --profile desktop add ./deepseek-gruvbox-themes
-
-# после публикации пакета в npm
-dsh plugin --profile desktop add deepseek-gruvbox-themes
 ```
 
-`web` — поставляемый профиль веб-интерфейса; подставьте своё имя профиля вместо `desktop`, если нужно. Пакет содержит манифест bundle (`dsh.bundle.patch`) и браузерную половину (`dsh.client`), поэтому `dsh plugin` подключает обе стороны.
+Пакет содержит манифест bundle (`dsh.bundle.patch`) и браузерную половину (`dsh.client`), поэтому `dsh plugin` подключает обе стороны.
 
 Удаление:
 
